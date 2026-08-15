@@ -1,0 +1,22 @@
+# Build
+build/
+out/
+target/
+
+# Gradle
+.gradle/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# wrapper 는 추적한다. 없으면 클론한 사람이 ./gradlew 를 못 쓴다.
+
+# wrapper(gradlew, gradle/wrapper/)는 추적한다. 없으면 클론한 사람이 실행할 수 없다.
