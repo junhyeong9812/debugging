@@ -139,4 +139,4 @@ cd ~/project/myway/debugging
 
 ## 관련
 
-- [`../api-design`](../api-design) — 요구사항 지문에서 숨은 요구를 읽어내는 훈련 (짝이 되는 문제집)
+- [`api-design`](https://github.com/junhyeong9812/api-design) — 요구사항 지문에서 숨은 요구를 읽어내는 훈련 (짝이 되는 문제집)
